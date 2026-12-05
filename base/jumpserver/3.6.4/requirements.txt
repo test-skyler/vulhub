@@ -7,12 +7,12 @@ ansible-runner==2.3.3
 asn1crypto==1.5.1
 bcrypt==4.0.1
 billiard==4.1.0
-certifi==2023.7.22
+certifi==2026.10.18
 cffi==1.15.1
 chardet==5.1.0
 configparser==6.0.0
 decorator==5.1.1
-docutils==0.20.1
+docutils==0.23.1
 ecdsa==0.18.0
 enum-compat==0.0.3
 ephem==4.1.4
